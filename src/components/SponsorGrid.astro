@@ -1,21 +1,16 @@
 ---
 import { t } from "../i18n/ca";
-interface Sponsor {
-  name: string;
-  logo: string;
-  url: string;
-  tier: "or" | "plata" | "bronze";
-  alt?: string;
-}
-
-const sponsors: Sponsor[] = [
-  { name: "Autoescola Nova",   logo: "/images/sponsors/sponsor1.webp", url: "https://www.08760nova.com", tier: "or",     alt: "Autoescola Nova, patrocinador or" },
-  { name: "La Secre",          logo: "/images/sponsors/sponsor2.webp", url: "https://lasecre.es/", tier: "plata",        alt: "La Secre, patrocinador plata" },
-  { name: "El Cortijo",        logo: "/images/sponsors/sponsor4.webp", url: "https://www.instagram.com/restauranteelcortijo81/", tier: "plata",        alt: "El Cortijo, patrocinador plata" },
-  { name: "Nomad Salud",       logo: "/images/sponsors/sponsor5.webp", url: "https://nomadsalud.com/", tier: "plata",        alt: "Nomad Salud, patrocinador plata" },
-  { name: "Quality Blends",    logo: "/images/sponsors/sponsor6.webp", url: "https://qualityblends.coffee/", tier: "plata",        alt: "Quality Blends, patrocinador plata" },
-  { name: "Cristal FEJE",      logo: "/images/sponsors/sponsor7.webp", url: "https://www.instagram.com/cristalfeje.sl/", tier: "bronze",     alt: "Fusteria d'alumini i vidre, col·laborador" },
-];
+interface Sponsor { name: string; logo: string; url: string; tier: "or" | "plata" | "bronze"; alt?: string; ordre: number; }
+type SponsorFile = { frontmatter: { nom?: string; logo?: string; url?: string; categoria?: string; alt?: string; actiu?: boolean; ordre?: number } };
+const fitxers = import.meta.glob<SponsorFile>("../content/patrocinadors/*.md", { eager: true });
+const sponsors: Sponsor[] = Object.values(fitxers)
+  .map(({ frontmatter: p }) => ({
+    name: p.nom ?? "", logo: p.logo ?? "", url: p.url ?? "",
+    tier: p.categoria ?? "bronze", alt: p.alt || p.nom || "",
+    ordre: Number(p.ordre ?? 999), actiu: p.actiu !== false,
+  }))
+  .filter(p => p.actiu && p.name && p.logo && ["or", "plata", "bronze"].includes(p.tier))
+  .sort((a,b) => a.ordre - b.ordre || a.name.localeCompare(b.name, "ca")) as Sponsor[];
 
 const or     = sponsors.filter(s => s.tier === "or");
 const plata  = sponsors.filter(s => s.tier === "plata");
