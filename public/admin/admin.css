@@ -1,0 +1,19 @@
+/* Admin only: compact image previews, never alter the public website. */
+[class*="ImageControl"] img,
+[class*="ImagePreview"] img,
+[class*="ImageWidget"] img,
+[data-testid*="image"] img {
+  display: block;
+  max-width: min(100%, 420px) !important;
+  max-height: 240px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  border-radius: 10px;
+}
+[class*="MediaLibrary"] img,
+[class*="MediaCard"] img {
+  max-width: 100% !important;
+  max-height: 160px !important;
+  object-fit: contain !important;
+}

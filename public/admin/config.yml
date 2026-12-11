@@ -202,7 +202,7 @@ collections:
     label: Inici
     files:
       - name: portada
-        label: Portada i carrusel
+        label: "🏠 Portada · Textos i carrusel"
         file: src/content/inici.yml
 
         fields:
