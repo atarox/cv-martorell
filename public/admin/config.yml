@@ -200,20 +200,22 @@ collections:
   # INICI
   - name: inici
     label: Inici
+    editor:
+      preview: false
     files:
       - name: portada
-        label: "🏠 Portada · Textos i carrusel"
+        label: Portada i carrusel
         file: src/content/inici.yml
 
         fields:
-          - label: Primera línia del títol
+          - label: "📝 Títol · línia 1"
             name: titol1
             widget: object
             fields:
               - { label: "Català (master)", name: ca, widget: string }
               - { label: "Castellano", name: es, widget: string }
 
-          - label: Segona línia del títol
+          - label: "Títol · línia 2"
             name: titol2
             widget: object
             fields:
@@ -227,9 +229,11 @@ collections:
               - { label: "Català (master)", name: ca, widget: string }
               - { label: "Castellano", name: es, widget: string }
 
-          - label: Fotografies del carrusel
+          - label: "🖼️ Fotografies del carrusel"
             name: slides
             widget: list
+            collapsed: true
+            summary: "{{fields.alt.ca}}"
             fields:
               - label: Imatge
                 name: imatge

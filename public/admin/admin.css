@@ -1,19 +1,19 @@
-/* Admin only: compact image previews, never alter the public website. */
+/* Decap CMS - editor compacto, sin afectar a la web publica. */
+/* Los selectores de clase son dependientes de Decap v3; verificar tras desplegar. */
+[class*="ObjectControl"] { margin-block: 8px !important; }
+[class*="ObjectControl"] [class*="ControlPane"] { padding-block: 8px !important; }
+[class*="ObjectControl"] [class*="FieldWrapper"] { margin-bottom: 10px !important; }
+[class*="ObjectControl"] [class*="TopBar"] { min-height: 34px !important; }
 [class*="ImageControl"] img,
 [class*="ImagePreview"] img,
 [class*="ImageWidget"] img,
 [data-testid*="image"] img {
-  display: block;
   max-width: min(100%, 420px) !important;
   max-height: 240px !important;
   width: auto !important;
   height: auto !important;
   object-fit: contain !important;
-  border-radius: 10px;
+  border-radius: 8px;
 }
 [class*="MediaLibrary"] img,
-[class*="MediaCard"] img {
-  max-width: 100% !important;
-  max-height: 160px !important;
-  object-fit: contain !important;
-}
+[class*="MediaCard"] img { max-width: 100% !important; max-height: 160px !important; object-fit: contain !important; }
