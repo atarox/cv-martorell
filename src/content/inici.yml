@@ -1,0 +1,34 @@
+titol1:
+  ca: Blau i negre,
+  es: Azul y negro,
+titol2:
+  ca: orgull de Martorell
+  es: orgullo de Martorell
+subtitol:
+  ca: Cantera, competició i compromís al Baix Llobregat
+  es: Cantera, competición y compromiso en el Baix Llobregat
+slides:
+- imatge: /images/club/accio1.webp
+  alt:
+    ca: Remat al partit
+    es: Remate en el partido
+  posicio: center top
+  efecte: zoom-out
+- imatge: /images/club/accio2.webp
+  alt:
+    ca: Màxima intensitat
+    es: Máxima intensidad
+  posicio: center center
+  efecte: pan-left
+- imatge: /images/club/accio3.webp
+  alt:
+    ca: Equip a pista
+    es: Equipo en pista
+  posicio: center bottom
+  efecte: pan-right
+- imatge: /images/club/accio4.webp
+  alt:
+    ca: Celebració
+    es: Celebración
+  posicio: center center
+  efecte: zoom-in
