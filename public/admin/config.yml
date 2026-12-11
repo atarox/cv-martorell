@@ -197,3 +197,64 @@ collections:
       - { label: Actiu, name: actiu, widget: boolean, default: true, hint: "Desactiva per ocultar sense eliminar" }
       - { label: Ordre, name: ordre, widget: number, value_type: int, default: 100 }
       - { label: Text alternatiu, name: alt, widget: string, required: false }
+  # INICI
+  - name: inici
+    label: Inici
+    files:
+      - name: portada
+        label: Portada i carrusel
+        file: src/content/inici.yml
+
+        fields:
+          - label: Primera línia del títol
+            name: titol1
+            widget: object
+            fields:
+              - { label: "Català (master)", name: ca, widget: string }
+              - { label: "Castellano", name: es, widget: string }
+
+          - label: Segona línia del títol
+            name: titol2
+            widget: object
+            fields:
+              - { label: "Català (master)", name: ca, widget: string }
+              - { label: "Castellano", name: es, widget: string }
+
+          - label: Subtítol
+            name: subtitol
+            widget: object
+            fields:
+              - { label: "Català (master)", name: ca, widget: string }
+              - { label: "Castellano", name: es, widget: string }
+
+          - label: Fotografies del carrusel
+            name: slides
+            widget: list
+            fields:
+              - label: Imatge
+                name: imatge
+                widget: image
+
+              - label: Descripció
+                name: alt
+                widget: object
+                fields:
+                  - { label: "Català (master)", name: ca, widget: string }
+                  - { label: "Castellano", name: es, widget: string }
+
+              - label: Posició
+                name: posicio
+                widget: select
+                options:
+                  - center top
+                  - center center
+                  - center bottom
+
+              - label: Efecte
+                name: efecte
+                widget: select
+                options:
+                  - zoom-in
+                  - zoom-out
+                  - pan-left
+                  - pan-right
