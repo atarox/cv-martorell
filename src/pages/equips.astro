@@ -1,4 +1,5 @@
 ---
+import { t } from "../i18n/ca";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { equips } from "../data/equips";
 
@@ -76,7 +77,7 @@ const categories = [...new Set(equips.map((e) => e.categoria))];
 
   <!-- Imagen -->
   <img
-    src="/images/equips/terra.webp"
+    src="/images/equips/17. Sitting volley.webp"
     alt="Vòlei Terra – Sitting Volei"
     class="absolute inset-0 w-full h-full object-cover"
   />
@@ -214,7 +215,7 @@ const categories = [...new Set(equips.map((e) => e.categoria))];
 
   <!-- CTA FINAL -->
   <section class="bg-brand-dark text-white py-16 text-center">
-    <h2 class="text-2xl font-extrabold">Vols unir-te al club?</h2>
+    <h2 class="text-2xl font-extrabold">{t("pages_equips.text_1")}</h2>
     <p class="text-white/60 mt-2 mb-6">
       Escriu-nos i t’informem de les proves.
     </p>

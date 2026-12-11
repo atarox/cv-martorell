@@ -1,4 +1,5 @@
 ---
+import { t } from "../i18n/ca";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const page = {
@@ -26,8 +27,8 @@ const socials = [
     <div class="absolute inset-0 opacity-10"
          style="background-image: radial-gradient(circle at 70% 30%, #76AFC2 0%, transparent 55%), radial-gradient(circle at 20% 80%, #2B6E7F 0%, transparent 50%);"></div>
     <div class="relative container mx-auto px-6 pt-32 pb-16 text-center">
-      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-3">Estem aquí per ajudar-te</p>
-      <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight">Contacte</h1>
+      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-3">{t("pages_contacte.text_1")}</p>
+      <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight">{t("pages_contacte.text_2")}</h1>
       <p class="mt-4 text-white/60 text-lg max-w-xl mx-auto">
         Qualsevol dubte sobre equips, inscripcions o patrocinis, escriu-nos i et responem aviat.
       </p>
@@ -42,7 +43,7 @@ const socials = [
       <aside class="md:col-span-2 space-y-8">
 
         <div>
-          <h2 class="text-xl font-extrabold text-brand-dark mb-5">On trobar-nos</h2>
+          <h2 class="text-xl font-extrabold text-brand-dark mb-5">{t("pages_contacte.text_3")}</h2>
           <ul class="space-y-5">
 
             <li class="flex gap-4">
@@ -53,7 +54,7 @@ const socials = [
                 </svg>
               </div>
               <div>
-                <p class="font-semibold text-brand-dark text-sm">Adreça</p>
+                <p class="font-semibold text-brand-dark text-sm">{t("pages_contacte.text_4")}</p>
                 <p class="text-ui-text text-sm mt-0.5">
                   Pavelló Municipal Can Cases<br/>
                   Carrer Josep Vilar s/n<br/>
@@ -69,7 +70,7 @@ const socials = [
                 </svg>
               </div>
               <div>
-                <p class="font-semibold text-brand-dark text-sm">Correu electrònic</p>
+                <p class="font-semibold text-brand-dark text-sm">{t("pages_contacte.text_5")}</p>
                 <a href="mailto:administracio@clubvoleimartorell.com"
                    class="text-secondary-blue text-sm hover:text-brand-dark transition-colors mt-0.5 block break-all">
                   administracio@clubvoleimartorell.com
@@ -84,7 +85,7 @@ const socials = [
                 </svg>
               </div>
               <div>
-                <p class="font-semibold text-brand-dark text-sm">Telèfon</p>
+                <p class="font-semibold text-brand-dark text-sm">{t("pages_contacte.text_6")}</p>
                 <a href="tel:+34937750050"
                    class="text-secondary-blue text-sm hover:text-brand-dark transition-colors mt-0.5 block">
                   +34 937 75 00 50
@@ -103,12 +104,12 @@ const socials = [
 
 		  <ul class="space-y-3 text-sm">
 			<li class="flex justify-between items-center">
-			  <span class="text-white/70">Dilluns</span>
+			  <span class="text-white/70">{t("pages_contacte.text_7")}</span>
 			  <span class="text-white font-medium">17:30 – 19:00</span>
 			</li>
 
 			<li class="flex justify-between items-center">
-			  <span class="text-white/70">Divendres</span>
+			  <span class="text-white/70">{t("pages_contacte.text_8")}</span>
 			  <span class="text-white font-medium">19:30 – 21:00</span>
 			</li>
 		  </ul>
@@ -116,7 +117,7 @@ const socials = [
 
        <!-- Xarxes -->
 <div>
-  <h3 class="font-extrabold text-brand-dark text-sm mb-3">Segueix-nos</h3>
+  <h3 class="font-extrabold text-brand-dark text-sm mb-3">{t("pages_contacte.text_9")}</h3>
   <div class="flex flex-col gap-3">
     {socials.map((s) => (
        <a
@@ -147,7 +148,7 @@ const socials = [
       <!-- Formulari (dreta) -->
       <div class="md:col-span-3">
         <div class="rounded-2xl bg-white shadow-soft border border-brand-light/20 p-8">
-          <h2 class="text-xl font-extrabold text-brand-dark mb-6">Envia'ns un missatge</h2>
+          <h2 class="text-xl font-extrabold text-brand-dark mb-6">{t("pages_contacte.text_10")}</h2>
 
           <!-- Missatge d'èxit (ocult per defecte) -->
           <div id="form-success"
@@ -156,8 +157,8 @@ const socials = [
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
             </svg>
             <div>
-              <p class="font-semibold text-teal-800 text-sm">Missatge enviat correctament!</p>
-              <p class="text-teal-700 text-sm mt-0.5">Ens posarem en contacte amb tu el més aviat possible.</p>
+              <p class="font-semibold text-teal-800 text-sm">{t("pages_contacte.text_11")}</p>
+              <p class="text-teal-700 text-sm mt-0.5">{t("pages_contacte.text_12")}</p>
             </div>
           </div>
 
@@ -168,8 +169,8 @@ const socials = [
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
             </svg>
             <div>
-              <p class="font-semibold text-red-800 text-sm">Hi ha hagut un error en enviar el missatge.</p>
-              <p class="text-red-700 text-sm mt-0.5">Si us plau, prova-ho de nou o escriu-nos directament per correu.</p>
+              <p class="font-semibold text-red-800 text-sm">{t("pages_contacte.text_13")}</p>
+              <p class="text-red-700 text-sm mt-0.5">{t("pages_contacte.text_14")}</p>
             </div>
           </div>
 
@@ -178,10 +179,10 @@ const socials = [
             <!-- Nom i cognom -->
             <div class="grid sm:grid-cols-2 gap-4">
               <div>
-                <label for="nom" class="block text-sm font-semibold text-brand-dark mb-1.5">Nom <span class="text-red-500">*</span></label>
+                <label for="nom" class="block text-sm font-semibold text-brand-dark mb-1.5">{t("pages_contacte.text_15")} <span class="text-red-500">*</span></label>
                 <input
                   type="text" id="nom" name="nom" required
-                  placeholder="El teu nom"
+                  placeholder={t("pages_contacte.attr_24")}
                   class="w-full rounded-xl border border-brand-light/40 bg-ui-bg/50 px-4 py-2.5 text-sm
                          text-brand-dark placeholder-ui-text
                          focus:outline-none focus:ring-2 focus:ring-brand-dark/30 focus:border-brand-dark
@@ -189,10 +190,10 @@ const socials = [
                 />
               </div>
               <div>
-                <label for="cognom" class="block text-sm font-semibold text-brand-dark mb-1.5">Cognoms</label>
+                <label for="cognom" class="block text-sm font-semibold text-brand-dark mb-1.5">{t("pages_contacte.text_16")}</label>
                 <input
                   type="text" id="cognom" name="cognom"
-                  placeholder="Els teus cognoms"
+                  placeholder={t("pages_contacte.attr_25")}
                   class="w-full rounded-xl border border-brand-light/40 bg-ui-bg/50 px-4 py-2.5 text-sm
                          text-brand-dark placeholder-ui-text
                          focus:outline-none focus:ring-2 focus:ring-brand-dark/30 focus:border-brand-dark
@@ -203,10 +204,10 @@ const socials = [
 
             <!-- Email -->
             <div>
-              <label for="email" class="block text-sm font-semibold text-brand-dark mb-1.5">Correu electrònic <span class="text-red-500">*</span></label>
+              <label for="email" class="block text-sm font-semibold text-brand-dark mb-1.5">{t("pages_contacte.text_17")} <span class="text-red-500">*</span></label>
               <input
                 type="email" id="email" name="email" required
-                placeholder="tu@email.com"
+                placeholder={t("pages_contacte.attr_26")}
                 class="w-full rounded-xl border border-brand-light/40 bg-ui-bg/50 px-4 py-2.5 text-sm
                        text-brand-dark placeholder-ui-text
                        focus:outline-none focus:ring-2 focus:ring-brand-dark/30 focus:border-brand-dark
@@ -217,11 +218,11 @@ const socials = [
             <!-- Telèfon (opcional) -->
             <div>
               <label for="telefon" class="block text-sm font-semibold text-brand-dark mb-1.5">
-                Telèfon <span class="text-ui-text font-normal">(opcional)</span>
+                Telèfon <span class="text-ui-text font-normal">{t("pages_contacte.text_18")}</span>
               </label>
               <input
                 type="tel" id="telefon" name="telefon"
-                placeholder="+34 6XX XXX XXX"
+                placeholder={t("pages_contacte.attr_27")}
                 class="w-full rounded-xl border border-brand-light/40 bg-ui-bg/50 px-4 py-2.5 text-sm
                        text-brand-dark placeholder-ui-text
                        focus:outline-none focus:ring-2 focus:ring-brand-dark/30 focus:border-brand-dark
@@ -231,7 +232,7 @@ const socials = [
 
             <!-- Motiu -->
             <div>
-              <label for="motiu" class="block text-sm font-semibold text-brand-dark mb-1.5">Motiu de la consulta <span class="text-red-500">*</span></label>
+              <label for="motiu" class="block text-sm font-semibold text-brand-dark mb-1.5">{t("pages_contacte.text_19")} <span class="text-red-500">*</span></label>
               <select
                 id="motiu" name="motiu" required
                 class="w-full rounded-xl border border-brand-light/40 bg-ui-bg/50 px-4 py-2.5 text-sm
@@ -239,17 +240,17 @@ const socials = [
                        focus:outline-none focus:ring-2 focus:ring-brand-dark/30 focus:border-brand-dark
                        transition-colors appearance-none cursor-pointer"
               >
-                <option value="" disabled selected>Selecciona un motiu…</option>
+                <option value="" disabled selected>{t("pages_contacte.text_20")}</option>
                 {motius.map(m => <option value={m}>{m}</option>)}
               </select>
             </div>
 
             <!-- Missatge -->
             <div>
-              <label for="missatge" class="block text-sm font-semibold text-brand-dark mb-1.5">Missatge <span class="text-red-500">*</span></label>
+              <label for="missatge" class="block text-sm font-semibold text-brand-dark mb-1.5">{t("pages_contacte.text_21")} <span class="text-red-500">*</span></label>
               <textarea
                 id="missatge" name="missatge" required rows="5"
-                placeholder="Explica'ns en què et podem ajudar…"
+                placeholder={t("pages_contacte.attr_28")}
                 class="w-full rounded-xl border border-brand-light/40 bg-ui-bg/50 px-4 py-2.5 text-sm
                        text-brand-dark placeholder-ui-text resize-none
                        focus:outline-none focus:ring-2 focus:ring-brand-dark/30 focus:border-brand-dark
@@ -265,7 +266,7 @@ const socials = [
                        focus:ring-brand-dark/30 cursor-pointer flex-shrink-0"
               />
               <label for="privacitat" class="text-xs text-ui-text cursor-pointer">
-                He llegit i accepto la <a href="/legal" class="underline hover:text-brand-dark transition-colors">política de privacitat</a>. Les meves dades s'utilitzaran únicament per respondre la meva consulta a través de correu electrònic.
+                He llegit i accepto la <a href="/legal" class="underline hover:text-brand-dark transition-colors">{t("pages_contacte.text_22")}</a>. Les meves dades s'utilitzaran únicament per respondre la meva consulta a través de correu electrònic.
 
               </label>
             </div>
@@ -280,7 +281,7 @@ const socials = [
                      disabled:opacity-50 disabled:cursor-not-allowed
                      flex items-center justify-center gap-2"
             >
-              <span id="btn-text">Enviar missatge</span>
+              <span id="btn-text">{t("pages_contacte.text_23")}</span>
               <svg id="btn-spinner" class="hidden w-4 h-4 animate-spin" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                 <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
                 <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 14.627 0 12 8h4a8 8 0 01-8 8V24C5.373 24 3 12 12z"></path>

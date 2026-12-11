@@ -1,4 +1,5 @@
 ---
+import { t } from "../i18n/ca";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { readdir } from 'fs/promises';
 import { join } from 'path';
@@ -42,8 +43,8 @@ const fites = [
     <div class="absolute inset-0 opacity-10"
          style="background-image: radial-gradient(circle at 30% 60%, #76AFC2 0%, transparent 55%), radial-gradient(circle at 75% 20%, #2B6E7F 0%, transparent 50%);"></div>
     <div class="relative container mx-auto px-6 pt-32 pb-16 text-center">
-      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-3">Club Voleibol Martorell</p>
-      <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight">La nostra història</h1>
+      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-3">{t("pages_historia.text_1")}</p>
+      <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight">{t("pages_historia.text_2")}</h1>
       <p class="mt-4 text-white/60 text-lg max-w-xl mx-auto">
         Gairebé 50 anys de voleibol, passió i comunitat a Martorell.
       </p>
@@ -54,7 +55,7 @@ const fites = [
   {paginesComic.length > 0 && (
     <section class="bg-ui-bg py-16">
       <div class="container mx-auto px-4 md:px-6 max-w-3xl">
-        <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2 text-center">Còmic</p>
+        <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2 text-center">{t("pages_historia.text_3")}</p>
         <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-10 text-center">
           Els nostres inicis en viñetes
         </h2>
@@ -74,8 +75,8 @@ const fites = [
 
   <!-- Timeline -->
   <section class="container mx-auto px-4 md:px-6 py-16 max-w-3xl">
-    <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2 text-center">La nostra trajectòria</p>
-    <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-10 text-center">Gairebé 50 anys d'història</h2>
+    <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2 text-center">{t("pages_historia.text_4")}</p>
+    <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-10 text-center">{t("pages_historia.text_5")}</h2>
     <ol class="relative border-l-2 border-brand-light/30 space-y-8 pl-8">
       {fites.map((f, i) => (
         <li class="relative">

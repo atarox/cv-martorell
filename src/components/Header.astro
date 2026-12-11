@@ -1,16 +1,17 @@
 ---
+import { t } from "../i18n/ca";
 interface NavItem {
   href: string;
   label: string;
 }
 
 const nav: NavItem[] = [
-  { href: "/", label: "Inici" },
-  { href: "/equips", label: "Equips" },
-  { href: "/club", label: "El Club" },
-  { href: "/historia", label: "Història" },
-  { href: "/socis", label: "Socis" },
-  { href: "/contacte", label: "Contacte" },
+  { href: "/", label: t("components_Header.nav_home") },
+  { href: "/equips", label: t("components_Header.nav_teams") },
+  { href: "/club", label: t("components_Header.nav_club") },
+  { href: "/historia", label: t("components_Header.nav_history") },
+  { href: "/socis", label: t("components_Header.nav_members") },
+  { href: "/contacte", label: t("components_Header.nav_contact") },
 ];
 ---
 
@@ -26,7 +27,7 @@ const nav: NavItem[] = [
     </a>
 
     <!-- Navegación desktop -->
-    <nav class="hidden md:flex items-center gap-6" aria-label="Navegació principal">
+    <nav class="hidden md:flex items-center gap-6" aria-label={t("components_Header.attr_1")}>
       {nav.map((item) => (
         <a
           href={item.href}
@@ -42,7 +43,7 @@ const nav: NavItem[] = [
     <button
       id="menuToggle"
       class="md:hidden text-white focus:outline-none focus:ring-2 focus:ring-white/60"
-      aria-label="Obrir menú"
+      aria-label={t("components_Header.attr_2")}
       aria-expanded="false"
     >
       <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">

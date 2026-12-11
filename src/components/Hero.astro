@@ -1,4 +1,5 @@
 ---
+import { t } from "../i18n/ca";
 const title1 = "Blau i negre,";
 const title2 = "orgull de Martorell";
 const subtitle = "Cantera, competició i compromís al Baix Llobregat";
@@ -54,13 +55,13 @@ const slides = [
   <!-- ENTITATS VINCULADES: cantonada superior dreta, sota el header -->
   <div class="absolute top-20 right-6 flex items-center gap-4" style="z-index:10;">
     <a href="https://www.martorell.cat" target="_blank" rel="noopener noreferrer"
-       aria-label="Ajuntament de Martorell"
+       aria-label={t("components_Hero.attr_2")}
        class="opacity-70 hover:opacity-80 transition-opacity duration-300">
       <img src="/images/sponsors/ajmartorell.webp" alt="Ajuntament de Martorell"
            class="h-20 object-contain drop-shadow-lg" loading="lazy" />
     </a>
     <a href="https://www.fcvolei.cat" target="_blank" rel="noopener noreferrer"
-       aria-label="Federació Catalana de Voleibol"
+       aria-label={t("components_Hero.attr_3")}
        class="opacity-70 hover:opacity-80 transition-opacity duration-300">
       <img src="/images/sponsors/fcvb.webp" alt="Federació Catalana de Voleibol"
            class="h-20 object-contain drop-shadow-lg" loading="lazy" />
@@ -132,7 +133,7 @@ const slides = [
 
   <!-- SCROLL INDICATOR -->
   <div id="hero-scroll" class="hidden md:flex absolute bottom-6 left-1/2 -translate-x-1/2 opacity-0 flex-col items-center gap-1" style="z-index:10;">
-    <span class="text-white/30 text-xs uppercase tracking-[0.2em]">Descobreix</span>
+    <span class="text-white/30 text-xs uppercase tracking-[0.2em]">{t("components_Hero.text_1")}</span>
     <div class="w-px h-8 bg-gradient-to-b from-white/30 to-transparent animate-pulse"></div>
   </div>
 

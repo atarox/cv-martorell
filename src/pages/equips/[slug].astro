@@ -1,4 +1,5 @@
 ---
+import { t } from "../../i18n/ca";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { equips } from "../../data/equips";
 
@@ -81,7 +82,7 @@ function formatData(data: string | null): string {
                   hover:bg-black/40 transition-all">
           <img src={patro.logo} alt={patro.nom} class="h-10 max-w-[140px] object-contain" />
           <div>
-            <p class="text-white/40 text-xs uppercase tracking-widest">Patrocinador oficial</p>
+            <p class="text-white/40 text-xs uppercase tracking-widest">{t("pages_equips_slug.text_1")}</p>
             <p class="text-white font-semibold text-sm">{patro.nom}</p>
           </div>
         </a>
@@ -93,7 +94,7 @@ function formatData(data: string | null): string {
             #{dades.posicio.pos}
           </span>
           <div>
-            <p class="text-white/40 text-xs uppercase">Posició</p>
+            <p class="text-white/40 text-xs uppercase">{t("pages_equips_slug.text_2")}</p>
             <p class="text-white text-sm font-semibold">
               {dades.posicio.gan}V · {dades.posicio.per}D · {dades.posicio.punts} pts
             </p>
@@ -119,7 +120,7 @@ function formatData(data: string | null): string {
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
           <div class="data-card">
-            <p class="card-label" style={`color: ${accentLight};`}>Últim resultat</p>
+            <p class="card-label" style={`color: ${accentLight};`}>{t("pages_equips_slug.text_3")}</p>
             {dades.ultimResultat ? (
               <div class="flex justify-between items-center mt-4">
                 <span class={esMartorell(dades.ultimResultat.local) ? "team-name--us" : "team-name--them"}>
@@ -131,20 +132,20 @@ function formatData(data: string | null): string {
                 </span>
               </div>
             ) : (
-              <p class="text-white/30 mt-4">Sense dades</p>
+              <p class="text-white/30 mt-4">{t("pages_equips_slug.text_4")}</p>
             )}
           </div>
 
           <div class="data-card">
-            <p class="card-label" style={`color: ${accentLight};`}>Proper partit</p>
+            <p class="card-label" style={`color: ${accentLight};`}>{t("pages_equips_slug.text_5")}</p>
             {dades.propersPartits?.[0] ? (
               <div class="flex justify-between items-center mt-4">
                 <span class="team-name--us">{dades.propersPartits[0].local}</span>
-                <span class="text-white/30 text-sm font-bold">VS</span>
+                <span class="text-white/30 text-sm font-bold">{t("pages_equips_slug.text_6")}</span>
                 <span class="team-name--us">{dades.propersPartits[0].visitant}</span>
               </div>
             ) : (
-              <p class="text-white/30 mt-4">Sense partits</p>
+              <p class="text-white/30 mt-4">{t("pages_equips_slug.text_7")}</p>
             )}
           </div>
         </div>
@@ -153,7 +154,7 @@ function formatData(data: string | null): string {
         {dades.clasificacion?.length > 0 && (
           <div class="data-card !p-0 overflow-hidden">
             <div class="px-6 py-4 border-b border-white/10">
-              <p class="card-label" style={`color: ${accentLight};`}>Classificació</p>
+              <p class="card-label" style={`color: ${accentLight};`}>{t("pages_equips_slug.text_8")}</p>
             </div>
             <div class="divide-y divide-white/5">
               {dades.clasificacion.map((fila: any) => (
@@ -171,7 +172,7 @@ function formatData(data: string | null): string {
         {dades.jugats.length > 0 && (
           <div class="data-card !p-0 overflow-hidden">
             <div class="px-6 py-4 border-b border-white/10">
-              <p class="card-label" style={`color: ${accentLight};`}>Partits jugats</p>
+              <p class="card-label" style={`color: ${accentLight};`}>{t("pages_equips_slug.text_9")}</p>
             </div>
             <div class="divide-y divide-white/5">
               {dades.jugats.map((p: any) => (
@@ -200,7 +201,7 @@ function formatData(data: string | null): string {
         {dades.propersPartits.length > 0 && (
           <div class="data-card !p-0 overflow-hidden">
             <div class="px-6 py-4 border-b border-white/10">
-              <p class="card-label" style={`color: ${accentLight};`}>Propers partits</p>
+              <p class="card-label" style={`color: ${accentLight};`}>{t("pages_equips_slug.text_10")}</p>
             </div>
             <div class="divide-y divide-white/5">
               {dades.propersPartits.map((p: any) => (
@@ -211,7 +212,7 @@ function formatData(data: string | null): string {
                     </p>
                   </div>
                   <div class="flex-shrink-0 text-center min-w-[80px]">
-                    <span class="text-sm font-bold text-white/30">VS</span>
+                    <span class="text-sm font-bold text-white/30">{t("pages_equips_slug.text_11")}</span>
                     <p class="text-white/20 text-xs mt-0.5">{formatData(p.data)}</p>
                   </div>
                   <div class="flex-1 text-left">

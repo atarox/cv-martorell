@@ -1,4 +1,5 @@
 ---
+import { t } from "../i18n/ca";
 import BaseLayout from "../layouts/BaseLayout.astro";
  
 
@@ -63,8 +64,8 @@ function formatData(iso: string) {
     <div class="absolute inset-0 opacity-10"
          style="background-image: radial-gradient(circle at 30% 60%, #76AFC2 0%, transparent 55%), radial-gradient(circle at 75% 20%, #2B6E7F 0%, transparent 50%);"></div>
     <div class="relative container mx-auto px-6 pt-32 pb-16 text-center">
-      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-3">Club Voleibol Martorell</p>
-      <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight">Informació al soci</h1>
+      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-3">{t("pages_socis.text_1")}</p>
+      <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight">{t("pages_socis.text_2")}</h1>
       <p class="mt-4 text-white/60 text-lg max-w-xl mx-auto">
         Tots els documents i protocols que necessites com a membre del club, en un sol lloc.
       </p>
@@ -122,8 +123,8 @@ function formatData(iso: string) {
 </section>
   <!-- Documents -->
   <section class="container mx-auto px-4 md:px-6 py-16">
-    <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-2 text-center">Documents</h2>
-    <p class="text-ui-text text-center mb-10">Descarrega, llegeix i guarda els documents oficials del club.</p>
+    <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-2 text-center">{t("pages_socis.text_3")}</h2>
+    <p class="text-ui-text text-center mb-10">{t("pages_socis.text_4")}</p>
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
       {documents.map((doc) => (
@@ -172,8 +173,8 @@ function formatData(iso: string) {
   <!-- FAQs -->
   <section class="bg-ui-bg py-16">
     <div class="container mx-auto px-4 md:px-6 max-w-3xl">
-      <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-2 text-center">Preguntes freqüents</h2>
-      <p class="text-ui-text text-center mb-10">Les consultes més habituals dels socis i famílies.</p>
+      <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-2 text-center">{t("pages_socis.text_5")}</h2>
+      <p class="text-ui-text text-center mb-10">{t("pages_socis.text_6")}</p>
 
       <div class="space-y-3" id="faq-list">
         {faqs.map((faq, i) => (
@@ -203,8 +204,8 @@ function formatData(iso: string) {
   <!-- CTA contacte -->
   <section class="bg-brand-dark py-14">
     <div class="container mx-auto px-6 text-center">
-      <h2 class="text-2xl font-extrabold text-white mb-2">Tens alguna altra pregunta?</h2>
-      <p class="text-white/60 mb-8 max-w-md mx-auto">Escriu-nos i et respondrem el més aviat possible.</p>
+      <h2 class="text-2xl font-extrabold text-white mb-2">{t("pages_socis.text_7")}</h2>
+      <p class="text-white/60 mb-8 max-w-md mx-auto">{t("pages_socis.text_8")}</p>
       <a
         href="/contacto"
         class="inline-flex items-center gap-2 rounded-pill bg-brand-light text-brand-dark px-8 py-3

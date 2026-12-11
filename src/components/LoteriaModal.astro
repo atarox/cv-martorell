@@ -1,4 +1,5 @@
 ---
+import { t } from "../i18n/ca";
 const lotteryNumber = "65187";
 const phoneDisplay = "693 865 809";
 const phoneInternational = "34693865809";
@@ -52,7 +53,7 @@ const whatsappUrl = `https://wa.me/${phoneInternational}?text=${encodeURICompone
           id="close-loteria-icon"
           type="button"
           class="group flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/15 text-white transition duration-200 hover:rotate-90 hover:bg-white/25 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-[#075e54]"
-          aria-label="Tancar el comunicat de la loteria"
+          aria-label={t("components_LoteriaModal.attr_5")}
         >
           <span class="text-3xl font-light leading-none" aria-hidden="true">
             ×
@@ -117,7 +118,7 @@ const whatsappUrl = `https://wa.me/${phoneInternational}?text=${encodeURICompone
             📲
           </span>
 
-          <span>Reservar ara per WhatsApp</span>
+          <span>{t("components_LoteriaModal.text_1")}</span>
         </a>
 
         <!-- Comunicado estilo WhatsApp -->
@@ -160,13 +161,13 @@ const whatsappUrl = `https://wa.me/${phoneInternational}?text=${encodeURICompone
                 </p>
 
                 <p>
-                  💶 <strong>Preu de la butlleta: 23 €</strong><br />
+                  💶 <strong>{t("components_LoteriaModal.text_2")}</strong><br />
                   20 € del preu original i 3 € per al club.
                 </p>
 
                 <div>
                   <p class="mb-1">
-                    📲 <strong>Com la podeu aconseguir?</strong>
+                    📲 <strong>{t("components_LoteriaModal.text_3")}</strong>
                   </p>
 
                   <ul class="ml-5 list-disc space-y-1">
@@ -244,13 +245,13 @@ const whatsappUrl = `https://wa.me/${phoneInternational}?text=${encodeURICompone
   id="loteria-reminder"
   class="fixed bottom-4 left-4 right-4 z-[9998] hidden items-center gap-3 rounded-2xl border border-white/10 bg-[#075e54] p-3 text-white shadow-2xl sm:left-auto sm:right-4 sm:w-[390px]"
   role="complementary"
-  aria-label="Recordatori de la loteria de Nadal"
+  aria-label={t("components_LoteriaModal.attr_6")}
 >
   <button
     id="open-loteria-modal"
     type="button"
     class="flex min-w-0 flex-1 items-center gap-3 rounded-xl text-left focus:outline-none focus:ring-2 focus:ring-white/80"
-    aria-label="Obrir informació de la loteria de Nadal"
+    aria-label={t("components_LoteriaModal.attr_7")}
   >
     <span
       class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white/15 text-2xl shadow-inner"

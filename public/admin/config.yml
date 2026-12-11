@@ -103,10 +103,61 @@ collections:
         required: false
         hint: "Només per equips federats amb pàgina pròpia."
 
+      - label: Categoria
+        name: categoria
+        widget: select
+        options: ["Aleví", "Infantil", "Cadet", "Juvenil", "Sènior", "Màster"]
+
+      - label: Gènere
+        name: genere
+        widget: select
+        options: ["Femení", "Masculí", "Mixt"]
+
+      - label: Variant
+        name: equip
+        widget: string
+        required: false
+
+      - label: Edats
+        name: edats
+        widget: string
+        required: false
+
+      - label: Icona
+        name: icon
+        widget: string
+        required: false
+        default: "🏐"
+
+      - label: Color accent
+        name: accent
+        widget: color
+        required: false
+        default: "#76AFC2"
+
+      - label: Gradient (classes Tailwind)
+        name: color
+        widget: hidden
+        default: "from-sky-900/80 to-brand-dark/90"
+
       - label: Fotografia
         name: foto
         widget: image
-        allow_multiple: false
+        required: false
+        choose_url: false
+        media_folder: /public/images/equips
+        public_folder: /images/equips
+        media_library:
+          allow_multiple: false
+        media_processing:
+          enabled: true
+          format:
+            enabled: true
+            default: webp
+          quality: 80
+          strip_metadata: true
+          width: 1200
+          height: null
 
       - label: Entrenador/a
         name: entrenador

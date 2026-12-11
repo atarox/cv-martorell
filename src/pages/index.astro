@@ -1,4 +1,5 @@
 ---
+import { t } from "../i18n/ca";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Hero from "../components/Hero.astro";
 import EquipsSummary from "../components/EquipsSummary.astro";
@@ -8,9 +9,9 @@ import PropersPartits from "../components/PropersPartits.astro";
 import LoteriaModal from "../components/LoteriaModal.astro";
 
 const page = {
-  title: "El voleibol viu a Martorell – CV Martorell",
+  title: t("pages_index.seo_title"),
   description:
-    "Entrenaments, partits i moments del CV Martorell. Descobreix el nostre dia a dia i segueix-nos a Instagram.",
+    t("pages_index.seo_description"),
 };
 ---
 

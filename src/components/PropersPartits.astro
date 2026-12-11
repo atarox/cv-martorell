@@ -1,4 +1,5 @@
 ---
+import { t } from "../i18n/ca";
 // ProperPartits.astro  — faldó ticker estil ESPN
 
 const WORKER_URL = "https://cv-martorell-worker.informatica-179.workers.dev";
@@ -69,7 +70,7 @@ function formatData(data: string | null): string {
         <span class="px-6 text-ui-textMuted text-sm">{error}</span>
       )}
       {!error && partits.length === 0 && (
-        <span class="px-6 text-ui-textMuted text-sm">No hi ha partits programats</span>
+        <span class="px-6 text-ui-textMuted text-sm">{t("components_PropersPartits.text_1")}</span>
       )}
       {!error && partits.length > 0 && (
         <div class="flex items-center gap-8 px-6 animate-marquee whitespace-nowrap">
@@ -78,7 +79,7 @@ function formatData(data: string | null): string {
               <a href={`/equips/${p.slug}`}
                  class="ticker-link text-sm font-semibold hover:underline">
                 {p.local}
-                <span class="text-ui-textMuted mx-1">vs</span>
+                <span class="text-ui-textMuted mx-1">{t("components_PropersPartits.text_2")}</span>
                 {p.visitant}
               </a>
               <span class="text-ui-textMuted text-xs">{formatData(p.data)}</span>

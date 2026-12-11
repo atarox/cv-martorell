@@ -1,4 +1,5 @@
 ---
+import { t } from "../i18n/ca";
 /**
  * Footer.astro – Premium edition
  * - Tipografia més marcada i CTA destacats
@@ -85,7 +86,7 @@ const socials = [
       </address>
 
       <!-- Xarxes socials amb icones reals -->
-      <div class="flex gap-4 mt-2" aria-label="Xarxes socials">
+      <div class="flex gap-4 mt-2" aria-label={t("components_Footer.attr_4")}>
         {socials.map((s) => (
           <a
             href={s.href}
@@ -110,9 +111,9 @@ const socials = [
     </div>
 
     <!-- Columna: navegació i legal -->
-    <nav aria-label="Navegació secundària" class="grid grid-cols-2 gap-x-6">
+    <nav aria-label={t("components_Footer.attr_5")} class="grid grid-cols-2 gap-x-6">
       <div>
-        <h3 class="text-white/90 font-extrabold">Club</h3>
+        <h3 class="text-white/90 font-extrabold">{t("components_Footer.text_1")}</h3>
         <ul class="mt-3 space-y-2">
           {navLinks.map((l) => (
             <li>
@@ -124,7 +125,7 @@ const socials = [
         </ul>
       </div>
       <div>
-        <h3 class="text-white/90 font-extrabold">Legal</h3>
+        <h3 class="text-white/90 font-extrabold">{t("components_Footer.text_2")}</h3>
         <ul class="mt-3 space-y-2">
           {policyLinks.map((l) => (
             <li>
@@ -139,7 +140,7 @@ const socials = [
 
     <!-- Columna: newsletter -->
     <div>
-      <h3 class="text-white/90 font-extrabold">Mantén-te al dia</h3>
+      <h3 class="text-white/90 font-extrabold">{t("components_Footer.text_3")}</h3>
       <p class="mt-2 text-white/70">
         Rep novetats, esdeveniments i resultats del club.
       </p>
@@ -148,7 +149,7 @@ const socials = [
           type="email"
           name="email"
           required
-          placeholder="tu@email.com"
+          placeholder={t("components_Footer.attr_6")}
           class="flex-1 rounded-md bg-white/10 text-white placeholder-white/60 px-3 py-2
                  border border-white/20 focus:outline-none focus:ring-2 focus:ring-white/40"
         />

@@ -1,4 +1,5 @@
 ---
+import { t } from "../i18n/ca";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const page = {
@@ -29,8 +30,8 @@ const xifres = [
     <div class="absolute inset-0 opacity-10"
          style="background-image: radial-gradient(circle at 15% 50%, #76AFC2 0%, transparent 55%), radial-gradient(circle at 85% 20%, #2B6E7F 0%, transparent 50%);"></div>
     <div class="relative container mx-auto px-6 pt-32 pb-16 text-center">
-      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-3">Des de 1975</p>
-      <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight">El nostre club</h1>
+      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-3">{t("pages_club.text_1")}</p>
+      <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight">{t("pages_club.text_2")}</h1>
       <p class="mt-4 text-white/60 text-lg max-w-2xl mx-auto">
         Una entitat sense ànim de lucre dedicada a la formació i promoció del voleibol a Martorell i la comarca del Baix Llobregat.
       </p>
@@ -108,7 +109,7 @@ const xifres = [
           />
         </div>
         <p class="font-extrabold text-brand-dark text-sm">{p.nom}</p>
-        <p class="text-ui-text text-xs">Coordinador</p>
+        <p class="text-ui-text text-xs">{t("pages_club.text_3")}</p>
       </div>
     ))}
   </div>
@@ -118,7 +119,7 @@ const xifres = [
   <section class="container mx-auto px-4 md:px-6 py-16 max-w-4xl">
     <div class="grid md:grid-cols-2 gap-10 items-center">
       <div>
-        <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2">Qui som</p>
+        <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2">{t("pages_club.text_4")}</p>
         <h2 class="text-3xl md:text-4xl font-extrabold text-brand-dark mb-5 leading-tight">
           Formant jugadors,<br/>construint persones
         </h2>
@@ -130,7 +131,7 @@ const xifres = [
         </p>
       </div>
       <div class="rounded-2xl bg-brand-dark p-8 text-white">
-        <p class="text-brand-light text-xs font-bold uppercase tracking-widest mb-4">Martorell, Ciutat de l'Esport</p>
+        <p class="text-brand-light text-xs font-bold uppercase tracking-widest mb-4">{t("pages_club.text_5")}</p>
         <p class="text-white/80 text-sm leading-relaxed mb-4">
           Martorell va ser reconeguda com a «Ciutat de l'Esport» l'any 2023, un distintiu que posa en valor la trajectòria del municipi en la promoció de l'activitat física i el suport a l'esport de base.
         </p>
@@ -144,8 +145,8 @@ const xifres = [
   <!-- Valors -->
   <section class="bg-ui-bg py-16">
     <div class="container mx-auto px-4 md:px-6">
-      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2 text-center">El nostre ADN</p>
-      <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-10 text-center">Els nostres valors</h2>
+      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2 text-center">{t("pages_club.text_6")}</p>
+      <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-10 text-center">{t("pages_club.text_7")}</h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4 max-w-4xl mx-auto">
         {valors.map(v => (
           <div class="rounded-2xl bg-white border border-brand-light/20 shadow-soft p-5 text-center hover:-translate-y-1 transition-transform duration-200">
@@ -163,13 +164,13 @@ const xifres = [
     <div class="container mx-auto px-4 md:px-6 max-w-4xl">
       <div class="grid md:grid-cols-2 gap-10 items-center">
         <div>
-          <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2">Projecte especial</p>
-          <h2 class="text-2xl md:text-3xl font-extrabold text-white mb-5">Sitting Voley</h2>
+          <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2">{t("pages_club.text_8")}</p>
+          <h2 class="text-2xl md:text-3xl font-extrabold text-white mb-5">{t("pages_club.text_9")}</h2>
           <p class="text-white/70 leading-relaxed mb-4">
             El Sitting Voley és una modalitat inclusiva del voleibol reconeguda per la Federació Internacional i present als Jocs Paralímpics. Es juga assegut, en una pista reduïda i amb la xarxa a menor alçada, la qual cosa permet la pràctica conjunta de persones amb i sense diversitat funcional.
           </p>
           <p class="text-white/70 leading-relaxed">
-            Som l'<strong class="text-white">únic club de Catalunya</strong> avalat per la Federació Catalana de Voleibol en aquesta especialitat, impulsant a més la creació d'una Selecció Catalana de Sitting Voley que participa en competicions d'àmbit nacional i europeu.
+            Som l'<strong class="text-white">{t("pages_club.text_10")}</strong> avalat per la Federació Catalana de Voleibol en aquesta especialitat, impulsant a més la creació d'una Selecció Catalana de Sitting Voley que participa en competicions d'àmbit nacional i europeu.
           </p>
         </div>
         <div class="grid grid-cols-2 gap-4">
@@ -186,33 +187,33 @@ const xifres = [
   <!-- Activitat esportiva i campus -->
   <section class="bg-ui-bg py-16">
     <div class="container mx-auto px-4 md:px-6 max-w-4xl">
-      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2 text-center">Més que competició</p>
-      <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-10 text-center">Activitat i comunitat</h2>
+      <p class="text-brand-light text-sm font-semibold uppercase tracking-widest mb-2 text-center">{t("pages_club.text_11")}</p>
+      <h2 class="text-2xl md:text-3xl font-extrabold text-brand-dark mb-10 text-center">{t("pages_club.text_12")}</h2>
       <div class="grid md:grid-cols-2 gap-6">
         <div class="rounded-2xl bg-white border border-brand-light/20 shadow-soft p-6">
           <span class="text-2xl mb-3 block">🏫</span>
-          <h3 class="font-extrabold text-brand-dark mb-2">Àmbit escolar</h3>
+          <h3 class="font-extrabold text-brand-dark mb-2">{t("pages_club.text_13")}</h3>
           <p class="text-ui-text text-sm leading-relaxed">
             Col·laborem amb escoles i instituts de Martorell portant entrenadors i material directament als centres, perquè l'alumnat no s'hagi de desplaçar fins al pavelló.
           </p>
         </div>
         <div class="rounded-2xl bg-white border border-brand-light/20 shadow-soft p-6">
           <span class="text-2xl mb-3 block">☀️</span>
-          <h3 class="font-extrabold text-brand-dark mb-2">Campus d'Estiu</h3>
+          <h3 class="font-extrabold text-brand-dark mb-2">{t("pages_club.text_14")}</h3>
           <p class="text-ui-text text-sm leading-relaxed">
             Una proposta esportiva i lúdica per a infants i joves durant l'estiu: entrenaments adaptats, sortides a la piscina i activitats d'oci. Esport, convivència i diversió en un entorn saludable.
           </p>
         </div>
         <div class="rounded-2xl bg-white border border-brand-light/20 shadow-soft p-6">
           <span class="text-2xl mb-3 block">🏆</span>
-          <h3 class="font-extrabold text-brand-dark mb-2">Competició</h3>
+          <h3 class="font-extrabold text-brand-dark mb-2">{t("pages_club.text_15")}</h3>
           <p class="text-ui-text text-sm leading-relaxed">
             Equips federats en totes les categories participant en lligues autonòmiques, tornejos comarcals i campionats. Formació d'entrenadors i staff tècnic propi.
           </p>
         </div>
         <div class="rounded-2xl bg-white border border-brand-light/20 shadow-soft p-6">
           <span class="text-2xl mb-3 block">📣</span>
-          <h3 class="font-extrabold text-brand-dark mb-2">Presència local</h3>
+          <h3 class="font-extrabold text-brand-dark mb-2">{t("pages_club.text_16")}</h3>
           <p class="text-ui-text text-sm leading-relaxed">
             Aparicions freqüents a la premsa i ràdio locals. Activitat setmanal al Pavelló Municipal amb entrenaments i partits que reuneixen famílies i públic de Martorell.
           </p>
@@ -223,8 +224,8 @@ const xifres = [
   <!-- CTA patrocini -->
   <section class="bg-brand-dark py-14">
     <div class="container mx-auto px-6 text-center">
-      <h2 class="text-2xl font-extrabold text-white mb-2">Vols formar part del projecte?</h2>
-      <p class="text-white/60 mb-8 max-w-md mx-auto">Uneix-te com a patrocinador o posa't en contacte amb nosaltres per a qualsevol consulta.</p>
+      <h2 class="text-2xl font-extrabold text-white mb-2">{t("pages_club.text_17")}</h2>
+      <p class="text-white/60 mb-8 max-w-md mx-auto">{t("pages_club.text_18")}</p>
       <div class="flex flex-col sm:flex-row gap-3 justify-center">
         <a href="/docs/dossier-patrocinadors.pdf" target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center gap-2 rounded-pill bg-white text-brand-dark px-6 py-3 font-bold hover:bg-brand-light transition-colors shadow-lg">
