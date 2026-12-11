@@ -6,7 +6,7 @@ genere: Masculí
 icon: 🏐
 accent: "#76AFC2"
 color: from-sky-900/80 to-brand-dark/90
-foto: /images/equips/ir32765073.webp
+foto: ""
 entrenador: test
 divisio: test
 actiu: false
